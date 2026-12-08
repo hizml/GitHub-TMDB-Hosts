@@ -37,7 +37,7 @@
 ```bash
 # GitHub-TMDB-Hosts Start
 140.82.112.25                 alive.github.com
-140.82.112.6                  api.github.com
+20.29.134.17                  api.github.com
 140.82.112.21                 api.individual.githubcopilot.com
 185.199.108.133               avatars.githubusercontent.com
 185.199.108.133               avatars0.githubusercontent.com
@@ -47,21 +47,21 @@
 185.199.108.133               avatars4.githubusercontent.com
 185.199.108.133               avatars5.githubusercontent.com
 185.199.108.133               camo.githubusercontent.com
-140.82.112.22                 central.github.com
+140.82.114.22                 central.github.com
 185.199.108.133               cloud.githubusercontent.com
-140.82.113.9                  codeload.github.com
-140.82.112.22                 collector.github.com
+20.29.134.24                  codeload.github.com
+140.82.113.21                 collector.github.com
 185.199.108.133               desktop.githubusercontent.com
 185.199.108.133               favicons.githubusercontent.com
-140.82.114.4                  gist.github.com
-16.15.207.155                 github-cloud.s3.amazonaws.com
-16.15.183.157                 github-com.s3.amazonaws.com
-16.15.183.16                  github-production-release-asset-2e65be.s3.amazonaws.com
-16.15.175.118                 github-production-repository-file-5c1aeb.s3.amazonaws.com
-16.15.213.195                 github-production-user-asset-6210df.s3.amazonaws.com
+172.194.218.192               gist.github.com
+16.15.163.21                  github-cloud.s3.amazonaws.com
+16.15.162.28                  github-com.s3.amazonaws.com
+16.15.183.142                 github-production-release-asset-2e65be.s3.amazonaws.com
+16.15.166.188                 github-production-repository-file-5c1aeb.s3.amazonaws.com
+16.15.171.78                  github-production-user-asset-6210df.s3.amazonaws.com
 185.199.108.105               github.blog
-140.82.114.3                  github.com
-140.82.113.17                 github.community
+172.194.218.192               github.com
+140.82.112.17                 github.community
 185.199.108.215               github.githubassets.com
 151.101.1.194                 github.global.ssl.fastly.net
 185.199.108.153               github.io
@@ -73,33 +73,33 @@
 13.107.42.16                  pipelines.actions.githubusercontent.com
 185.199.108.133               raw.githubusercontent.com
 185.199.108.133               user-images.githubusercontent.com
-150.171.109.114               vscode.dev
-140.82.114.21                 education.github.com
+150.171.110.145               vscode.dev
+140.82.112.21                 education.github.com
 185.199.108.133               private-user-images.githubusercontent.com
-18.160.10.119                 tmdb.org
-13.227.65.16                  api.tmdb.org
-3.170.42.109                  files.tmdb.org
-3.171.38.13                   themoviedb.org
-3.170.19.104                  api.themoviedb.org
-3.171.38.13                   www.themoviedb.org
-3.170.3.114                   auth.themoviedb.org
-169.150.236.97                image.tmdb.org
-169.150.236.107               images.tmdb.org
+52.85.129.31                  tmdb.org
+143.204.160.10                api.tmdb.org
+52.84.158.100                 files.tmdb.org
+3.163.175.124                 themoviedb.org
+18.238.238.125                api.themoviedb.org
+3.163.175.124                 www.themoviedb.org
+99.86.101.120                 auth.themoviedb.org
+143.244.50.84                 image.tmdb.org
+143.244.50.82                 images.tmdb.org
 44.215.137.99                 imdb.com
-18.67.62.75                   www.imdb.com
-3.168.36.161                  secure.imdb.com
-18.67.62.75                   s.media-imdb.com
+52.84.160.138                 www.imdb.com
+52.84.160.138                 secure.imdb.com
+52.84.160.138                 s.media-imdb.com
 98.82.155.134                 us.dd.imdb.com
-18.67.62.75                   www.imdb.to
+52.84.160.138                 www.imdb.to
 44.215.137.99                 origin-www.imdb.com
-13.226.216.214                ia.media-imdb.com
-13.249.30.110                 imdb-video.media-imdb.com
+151.101.1.16                  ia.media-imdb.com
+99.86.101.115                 imdb-video.media-imdb.com
 151.101.1.16                  f.media-amazon.com
-3.171.75.86                   thetvdb.com
-3.170.35.80                   api.thetvdb.com
+52.85.138.81                  thetvdb.com
+52.85.138.81                  api.thetvdb.com
 
 
-# Update time: 2026-12-07T07:41:16+08:00
+# Update time: 2026-12-08T13:50:38+08:00
 # Update url: https://raw.githubusercontent.com/hizml/GitHub-TMDB-Hosts/main/hosts
 # Star me: https://github.com/hizml/GitHub-TMDB-Hosts
 # Star original: https://github.com/521xueweihan/GitHub520
@@ -107,7 +107,7 @@
 
 ```
 
-该内容会自动定时更新，数据更新时间：2026-12-07T07:41:16+08:00
+该内容会自动定时更新，数据更新时间：2026-12-08T13:50:38+08:00
 
 #### 2. 修改 hosts 文件
 
